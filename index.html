@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Savareesan Kaliyappan</title>
+<meta name="claude:search" content="Personal portfolio website of Savareesan Kaliyappan, a creative lead and UI/UX designer in Bengaluru. Visitors filter selected projects, read services and career history, and copy an email address. White page with deep viridian fields and an illustrated pencil line linking a billboard, event stage, heart and app screen. Also: designer portfolio, resume site.">
+<meta name="description" content="Creative lead and UI/UX designer in Bengaluru. Advertising, live events, healthcare communication and UI/UX design.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%230b5c4d'/%3E%3Cpath d='M27 12c-6-5-15-2-14 3s14 4 14 10-9 7-15 2' fill='none' stroke='%23ffc93c' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='29' cy='11' r='4' fill='%23ff6242'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<style>
+/* Colours: change these to re-theme the whole site. Second value = dark mode. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0c1714);--ink:light-dark(#10201b,#eef5f1);--soft:light-dark(#51615b,#a5b8b0);
+--line:light-dark(#dbe3df,#27392f);--green:light-dark(#0b5c4d,#0d5143);--link:light-dark(#0b5c4d,#7fd6bf);--coral:#ff6242}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit}
+h2{font-size:clamp(34px,4.6vw,56px);line-height:1.05;letter-spacing:-.035em;font-weight:700}
+.w{width:min(1240px,100% - max(10vw,32px));margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;border:1.5px solid var(--ink);background:none;color:var(--ink);font-weight:500;font-size:17px;line-height:1;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--coral);border-color:var(--coral);color:#10201b}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<style>
+.top{position:relative;overflow:hidden}
+.top::before{content:"";position:absolute;inset:0 0 0 57%;background:#0b5c4d}
+.top>*{position:relative}
+.nav{display:flex;align-items:center;gap:36px;padding-block:22px}
+.nav .me{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none;margin-right:auto}
+.nav .me svg{width:34px;height:34px}
+.nav ul{display:flex;gap:30px;color:#fff}
+.nav li a{text-decoration:none;font-weight:500;display:flex;align-items:center;min-height:44px}
+.nav li a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.hero{display:grid;grid-template-columns:minmax(0,56fr) minmax(0,44fr);align-items:center;min-height:min(700px,84vh)}
+.hero .txt{padding:32px 40px 72px 0}
+.hero h1{font-size:clamp(42px,6vw,84px);line-height:.98;letter-spacing:-.05em;font-weight:700;margin:14px 0 26px}
+.hero p{font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:31em}
+.hero .hi{font-weight:500;color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.art{display:block;width:100%;max-height:700px}.lb{font:700 25px "Schibsted Grotesk",sans-serif;letter-spacing:-.5px;fill:#0b3a31}
+.bob{animation:bob 6s ease-in-out infinite alternate}.bob.b{animation-duration:7.5s;animation-direction:alternate-reverse}
+@keyframes bob{to{transform:translateY(-14px)}}
+@media(max-width:800px){
+.top::before{inset:auto 0 0 0;height:490px}
+.nav{flex-wrap:wrap;gap:4px 20px;padding-block:14px}.nav ul{color:var(--ink);gap:24px;width:100%}
+.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero .txt{padding:28px 0 40px}
+.art{height:490px;padding-block:14px}}
+</style>
+<header class="top" id="home">
+<nav class="nav w" aria-label="Main">
+<a class="me" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0b5c4d"/><path d="M27 12c-6-5-15-2-14 3s14 4 14 10-9 7-15 2" fill="none" stroke="#ffc93c" stroke-width="5" stroke-linecap="round"/><circle cx="29" cy="11" r="4" fill="#ff6242"/></svg>Savareesan</a>
+<ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+<div class="hero w">
+<div class="txt">
+<p class="hi">Hi, I’m Savareesan Kaliyappan</p>
+<h1>Creative lead and UI/UX designer</h1>
+<p>I’m based in Bengaluru, with 13+ years across advertising, live events and healthcare. I take an idea from pencil sketch to billboard, stage, campaign or screen.</p>
+<div class="acts"><a class="btn fill" href="#work">See my work</a><a class="btn" href="#contact">Let’s talk</a></div>
+</div>
+<svg class="art" viewBox="-34 -22 674 762" role="img" aria-label="Illustration: a large pencil draws one line that connects an advertising billboard, a live event stage, a healthcare heart and an app design screen">
+<defs>
+<linearGradient id="disc"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b9d8cc"/></linearGradient>
+<linearGradient id="hr" x2="1" y2="1"><stop offset="0" stop-color="#ff9a78"/><stop offset=".4" stop-color="#ff6242"/><stop offset="1" stop-color="#c02f22"/></linearGradient>
+<linearGradient id="mg" x2="0" y2="1"><stop offset="0" stop-color="#ff8a63"/><stop offset="1" stop-color="#d63d2a"/></linearGradient>
+<linearGradient id="sc" x2="0" y2="1"><stop offset="0" stop-color="#3b2a86"/><stop offset="1" stop-color="#d9488f"/></linearGradient>
+<linearGradient id="bm" x2="0" y2="1"><stop offset="0" stop-color="#fff2b0" stop-opacity=".85"/><stop offset="1" stop-color="#fff2b0" stop-opacity="0"/></linearGradient>
+<linearGradient id="ph" x2="1" y2="1"><stop offset="0" stop-color="#5b95ff"/><stop offset="1" stop-color="#2454c4"/></linearGradient>
+</defs>
+<circle cx="330" cy="370" r="300" fill="#10705e"/><circle cx="330" cy="370" r="205" fill="#147966"/>
+<!-- one line from the pencil through every field -->
+<path id="ln" d="M404 176C330 236 40 150 40 300S610 300 612 440 26 470 30 612 330 720 470 690" transform="translate(0 7)" fill="none" stroke="#073f34" stroke-width="17" stroke-linecap="round"/>
+<path d="M404 176C330 236 40 150 40 300S610 300 612 440 26 470 30 612 330 720 470 690" fill="none" stroke="#ffc93c" stroke-width="15" stroke-linecap="round"/>
+<!-- pencil -->
+<g><g transform="translate(404 176) rotate(54)">
+<path d="M-26-60V-214H26V-60z" fill="#f5b638"/><path d="M-26-60V-214H-9V-60z" fill="#ffdf8c"/><path d="M11-60V-214H26V-60z" fill="#cf8c14"/>
+<path d="M-26-60 0 0 26-60q-8-10-15 0-10-12-20 0-9-12-17 0z" fill="#f8dfb8"/><path d="M-9-21 0 0 9-21q-9 6-18 0z" fill="#10201b"/>
+<path d="M-26-214h52v-20h-52z" fill="#dfe7ea"/><path d="M-26-224h52" stroke="#9fb0b5" stroke-width="4"/><path d="M-26-234v-14a26 22 0 0 1 52 0v14z" fill="#ff7150"/></g></g>
+
+<!-- ADVERTISING -->
+<g><ellipse cx="178" cy="290" rx="136" ry="30" fill="#073f34"/><path d="M48 238v36a130 30 0 0 0 260 0v-36z" fill="url(#disc)"/><ellipse cx="178" cy="238" rx="130" ry="30" fill="#fff"/>
+<path d="M104 160h12v80h-12zM222 160h12v80h-12z" fill="#33524a"/>
+<rect x="60" y="42" width="222" height="136" rx="8" fill="#10201b"/><rect x="54" y="36" width="222" height="136" rx="8" fill="#fff"/><path d="M62 44h206v120H62z" fill="#2f6fdb"/>
+<path d="M62 164 150 44h60L122 164z" fill="#4a86ec"/>
+<path d="M92 84h66l-7 62q-1 10-11 10h-30q-10 0-11-10z" fill="#fff"/><path d="M95 104h60l-3 26H98z" fill="#ff6242"/><rect x="86" y="74" width="78" height="14" rx="6" fill="#ffc93c"/><path d="M112 66q-8-8 0-15M130 66q-8-8 0-15" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M184 72h66M184 94h48" stroke="#fff" stroke-width="12" stroke-linecap="round"/><rect x="178" y="116" width="62" height="24" rx="12" fill="#ffc93c"/>
+<g transform="translate(250 214) rotate(-16)"><path d="M-26 6h15l6 28h-14z" fill="#10201b"/><path d="M-44-16h28L34-44V38L-16 12h-28q-8 0-8-8V-8q0-8 8-8z" fill="url(#mg)"/><ellipse cx="34" cy="-3" rx="13" ry="41" fill="#ffd3c4"/><ellipse cx="35" cy="-3" rx="7" ry="27" fill="#a92c1e"/><path d="M60-26l18-11M64-3h20M60 20l18 11" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
+<text x="178" y="290" text-anchor="middle" class="lb">Advertising</text></g>
+
+<!-- EVENTS -->
+<g><ellipse cx="462" cy="462" rx="146" ry="32" fill="#073f34"/><path d="M322 408v36a140 32 0 0 0 280 0v-36z" fill="url(#disc)"/><ellipse cx="462" cy="408" rx="140" ry="32" fill="#fff"/>
+<path d="M356 262h212v132H356z" fill="url(#sc)"/>
+<circle cx="462" cy="322" r="46" fill="#ffc93c"/>
+<path d="M380 262h26l34 132h-96zM518 262h26l36 132h-96z" fill="url(#bm)"/>
+<g fill="#10201b"><circle cx="462" cy="306" r="13"/><path d="M446 324q16-8 32 0l5 34-9 2-1 34h-9l-2-26-2 26h-9l-1-34-9-3z"/><path d="M474 326l22-26 7 6-24 34z"/></g><path d="M498 304l8-14" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M340 238h244v26H340zM340 238h18v160h-18zM566 238h18v160h-18z" fill="#dfe7ea"/>
+<path d="M340 264l22-26 22 26 22-26 22 26 22-26 22 26 22-26 22 26 22-26 22 26 22-26M340 276l18 20-18 20 18 20-18 20 18 20M584 276l-18 20 18 20-18 20 18 20-18 20" stroke="#6f868c" stroke-width="4" fill="none"/>
+<g fill="#10201b"><path d="M380 260h26l-4 16h-18zM449 260h26l-4 16h-18zM518 260h26l-4 16h-18z"/></g>
+<rect x="318" y="334" width="44" height="72" rx="5" fill="#10201b"/><rect x="562" y="334" width="44" height="72" rx="5" fill="#10201b"/><g fill="#51706a"><circle cx="340" cy="352" r="9"/><circle cx="340" cy="382" r="15"/><circle cx="584" cy="352" r="9"/><circle cx="584" cy="382" r="15"/></g>
+<g fill="#0b3a31" stroke="#0b3a31" stroke-width="8" stroke-linecap="round"><circle cx="396" cy="404" r="9"/><circle cx="430" cy="410" r="10"/><circle cx="466" cy="406" r="9"/><circle cx="500" cy="411" r="10"/><circle cx="534" cy="404" r="9"/><path d="M382 408v-22M446 412v-24M484 412v-24M518 412v-22M548 408v-20"/><path d="M390 417q72 16 148 0" stroke-width="15"/></g>
+<text x="462" y="461" text-anchor="middle" class="lb">Events</text></g>
+
+<!-- HEALTHCARE -->
+<g><ellipse cx="172" cy="614" rx="136" ry="30" fill="#073f34"/><path d="M42 562v36a130 30 0 0 0 260 0v-36z" fill="url(#disc)"/><ellipse cx="172" cy="562" rx="130" ry="30" fill="#fff"/>
+<ellipse cx="164" cy="566" rx="60" ry="11" fill="#c5dcd3"/>
+<path d="M160 562C96 516 74 482 78 448c4-36 56-50 82-12 26-38 78-24 82 12 4 34-18 68-82 114z" fill="url(#hr)"/><path d="M94 452q4-20 24-22" stroke="#ffd3c4" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M82 490h38l12-24 20 52 18-66 14 38h54" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(262 520)"><rect x="-20" y="-52" width="50" height="104" rx="7" fill="#10201b"/><rect x="-26" y="-56" width="50" height="104" rx="7" fill="#fff"/><path d="M-26-56h50v30h-50z" fill="#2f9e86"/><path d="M-6-51H4v7h7v9H4v7H-6v-7h-7v-9h7z" fill="#fff"/><path d="M-16-12h30M-16 2h30" stroke="#a9c9bd" stroke-width="6" stroke-linecap="round"/><path d="M-16 38V24h7v14zM-4 38V16H3v22zM8 38V10h7v28z" fill="#ff6242"/></g>
+<text x="172" y="614" text-anchor="middle" class="lb">Healthcare</text></g>
+
+<!-- UI/UX -->
+<g><ellipse cx="462" cy="706" rx="126" ry="28" fill="#073f34"/><path d="M342 656v36a120 28 0 0 0 240 0v-36z" fill="url(#disc)"/><ellipse cx="462" cy="656" rx="120" ry="28" fill="#fff"/>
+<rect x="376" y="534" width="156" height="118" rx="10" fill="#10201b"/><rect x="370" y="528" width="156" height="118" rx="10" fill="#fff"/><path d="M370 548v-10q0-10 10-10h136q10 0 10 10v10z" fill="#cfe5dc"/><circle cx="382" cy="538" r="4" fill="#ff6242"/><circle cx="394" cy="538" r="4" fill="#ffc93c"/>
+<path d="M380 556h72v44h-72z" fill="#ffc93c"/><path d="M380 600l24-24 16 14 14-10 18 20z" fill="#ff6242"/><path d="M382 614h58M382 630h38" stroke="#10201b" stroke-width="7" stroke-linecap="round"/>
+<rect x="478" y="516" width="78" height="144" rx="14" fill="#10201b"/><rect x="484" y="523" width="66" height="130" rx="9" fill="url(#ph)"/><circle cx="517" cy="560" r="19" fill="#fff"/><path d="M511 550l16 10-16 10z" fill="#ff6242"/><path d="M496 594h42M496 608h28" stroke="#fff" stroke-width="6" stroke-linecap="round"/><rect x="494" y="622" width="46" height="18" rx="9" fill="#ffc93c"/>
+<path d="M530 628l44 17-19 7-8 19z" fill="#fff" stroke="#10201b" stroke-width="5" stroke-linejoin="round"/>
+<text x="462" y="704" text-anchor="middle" class="lb">UI/UX design</text></g>
+</svg>
+</div>
+</header>
+
+<!-- ============ WORK ============ -->
+<style>
+.work{padding-block:clamp(64px,8vw,112px)}
+.wh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:22px;margin-bottom:34px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{min-height:44px;padding:0 18px;border:0;border-radius:10px;background:none;color:var(--ink);font:500 16px/1 "Schibsted Grotesk",sans-serif;cursor:pointer}
+.tabs button:hover{background:var(--line)}.tabs [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 24px}
+.grid li{grid-column:span 2}.grid.all li:nth-child(-n+2){grid-column:span 3}
+.grid a{text-decoration:none;display:block}
+.pic{display:block;aspect-ratio:3/2;border-radius:16px;overflow:hidden}
+.pic svg,.pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.grid a:hover svg,.grid a:hover img{transform:scale(1.05)}
+.grid h3{font-size:22px;line-height:1.2;letter-spacing:-.02em;margin:16px 0 4px}
+.grid p{color:var(--soft);font-size:16px}
+.grid .go{display:inline-block;margin-top:8px;font-weight:500;font-size:16px;color:var(--link);text-decoration:underline;text-underline-offset:4px}
+.note{color:var(--soft);font-size:15px;margin-top:36px}
+@media(max-width:800px){.grid li,.grid.all li:nth-child(-n+2){grid-column:span 3}}
+@media(max-width:540px){.grid li,.grid.all li:nth-child(-n+2){grid-column:span 6}}
+</style>
+<main>
+<section class="work w" id="work">
+<div class="wh"><h2>Selected work</h2><div class="tabs" id="tabs" role="group" aria-label="Filter projects"></div></div>
+<ul class="grid all" id="grid"></ul>
+<p class="note">Covers here are illustrations. Open a project to see the real work, or browse more on <a href="https://www.behance.net/SavareesanKaliyappan">Behance</a> and <a href="https://dribbble.com/Savareesan">Dribbble</a>.</p>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<style>
+.serv{background:#ffd873;color:#10201b;padding-block:clamp(64px,8vw,112px)}
+.serv ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px;margin-top:48px}
+.serv svg{width:76px;height:76px;display:block;margin-bottom:18px}
+.serv h3{font-size:23px;line-height:1.15;letter-spacing:-.02em;margin-bottom:10px}
+.serv li p{font-size:16px}
+.cli{margin-top:56px;padding-top:26px;border-top:2px solid #10201b;display:grid;grid-template-columns:1fr 3fr;gap:12px 28px}
+.cli b{font-weight:700}.cli p+b{margin-top:0}
+@media(max-width:900px){.serv ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.serv ul,.cli{grid-template-columns:minmax(0,1fr)}.cli p{margin-bottom:12px}}
+</style>
+<section class="serv" id="services"><div class="w">
+<h2>What I do</h2>
+<ul>
+<li><svg viewBox="0 0 76 76" aria-hidden="true"><rect x="4" y="10" width="68" height="50" rx="8" fill="#0b5c4d"/><path d="M12 38h14l6-14 10 26 7-12h15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 70h24" stroke="#10201b" stroke-width="6" stroke-linecap="round"/></svg><h3>Healthcare communication</h3><p>Medical infographics, presentations, emailers, newsletters and eDetailers, with approved content kept exactly as supplied.</p></li>
+<li><svg viewBox="0 0 76 76" aria-hidden="true"><rect x="16" y="4" width="44" height="68" rx="9" fill="#10201b"/><rect x="21" y="10" width="34" height="56" rx="4" fill="#fff"/><rect x="25" y="14" width="26" height="18" rx="3" fill="#ff6242"/><path d="M27 41h22M27 50h14" stroke="#0b5c4d" stroke-width="5" stroke-linecap="round"/></svg><h3>UI/UX design</h3><p>Websites, portals, landing pages and app screens designed in Figma, from first wireframe to final interface.</p></li>
+<li><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="28" cy="30" r="24" fill="#ff6242"/><path d="M34 26h38v38H34z" fill="#0b5c4d"/><path d="M34 26h17.7A24 24 0 0 1 34 53.200z" fill="#fff"/></svg><h3>Brand identity</h3><p>Logos, characters, brochures and packaging. I agree a pencil concept with you first, which cuts rework later.</p></li>
+<li><svg viewBox="0 0 76 76" aria-hidden="true"><path d="M4 26 38 8l34 18v8H4z" fill="#ff6242"/><path d="M10 34h56v32H10z" fill="#fff"/><path d="M10 34h8v32h-8zM58 34h8v32h-8z" fill="#0b5c4d"/><path d="M26 52h24v14H26z" fill="#10201b"/></svg><h3>Events and exhibitions</h3><p>Key visuals, booths, stage and signage, planned with fabrication, dimensions and print in mind.</p></li>
+</ul>
+<div class="cli">
+<b>Healthcare clients</b><p>Viatris, Sanofi, AstraZeneca, Novo Nordisk, AbbVie, Bayer, Haleon, Menarini, GSK, Zuellig Pharma</p>
+<b>Brand and event clients</b><p>Toyota, Bata, ABB, Bharat Electronics, Centum Electronics, Kingfisher, Navya Foods, Coffee India</p>
+</div>
+</div></section>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.about{padding-block:clamp(64px,8vw,112px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px 72px}
+.about .bio p{margin-top:20px;max-width:34em}
+.about .bio .btn{margin-top:30px}
+.about ol li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.about ol li:first-child{padding-top:6px}
+.about ol h3{font-size:21px;letter-spacing:-.02em;line-height:1.25}
+.about ol span{color:var(--soft);font-size:16px;white-space:nowrap}
+.about ol p{color:var(--soft);font-size:16px;grid-column:1/-1}
+@media(max-width:800px){.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.about ol li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about w" id="about">
+<div class="bio"><h2>About me</h2>
+<p>My work has moved from advertising to live events to healthcare, so I look at a brief from three sides: what the client needs, what the audience will notice, and what it takes to produce.</p>
+<p>Today I lead a creative team, train them, and use AI tools alongside Adobe Creative Suite and Figma to bring 3D visuals and digital work in-house.</p>
+<p>My T-SHIELD logo won a best creative logo award from Toyota Kirloskar Motor.</p>
+<a class="btn" href="https://www.linkedin.com/in/savareesan-kaliyappan/">See my LinkedIn</a></div>
+<ol>
+<li><h3>Creative Lead</h3><span>2021 to now</span><p>DAP E-nnovative Solutions</p></li>
+<li><h3>Senior Visual Lead</h3><span>2019 to 2021</span><p>Frame Event &amp; Production</p></li>
+<li><h3>Assistant Creative Manager</h3><span>2017 to 2019</span><p>Eblitz Creations</p></li>
+<li><h3>Creative Lead</h3><span>2013 to 2017</span><p>Srishti India Advertising Agency</p></li>
+</ol>
+</section>
+</main>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.end{background:var(--green);color:#fff;padding-block:clamp(64px,8vw,112px) 28px}
+.end p{font-size:19px;margin-top:18px;max-width:32em}
+.mail{display:block;font-size:clamp(22px,4.6vw,56px);font-weight:700;letter-spacing:-.035em;line-height:1.15;margin:38px 0 28px;text-decoration-thickness:3px;text-underline-offset:.16em;text-decoration-color:var(--coral);overflow-wrap:anywhere}
+.end .btn{border-color:#fff;color:#fff}.end .btn.fill{background:#fff;color:#10201b}.end .btn:hover{background:var(--coral);border-color:var(--coral);color:#10201b}
+.ft{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;margin-top:clamp(56px,8vw,104px);padding-top:18px;border-top:1px solid #ffffff55;font-size:16px}
+.ft span{margin-right:auto}.ft a{display:flex;align-items:center;min-height:44px}
+</style>
+<footer class="end" id="contact"><div class="w">
+<h2>Let’s work together</h2>
+<p>Tell me what you’re making, who it’s for and when you need it.</p>
+<a class="mail" href="mailto:ksavareesan@gmail.com?subject=Project%20enquiry">ksavareesan@gmail.com</a>
+<div class="acts"><button class="btn fill" id="copy" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/savareesan-kaliyappan/">Message on LinkedIn</a></div>
+<div class="ft"><span>Savareesan Kaliyappan, Bengaluru</span><a href="https://www.behance.net/SavareesanKaliyappan">Behance</a><a href="https://dribbble.com/Savareesan">Dribbble</a><a href="https://www.linkedin.com/in/savareesan-kaliyappan/">LinkedIn</a><a href="#home">Back to top</a></div>
+</div></footer>
+
+<script>
+{
+/* Cover drawings, used until a project has its own image */
+const svg=(bg,x)=>`<svg viewBox="0 0 480 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="${bg}" d="M0 0h480v320H0z"/>${x}</svg>`;
+const hex=(x,y,r,f)=>`<path fill="${f}" d="M${[0,1,2,3,4,5].map(i=>{const a=Math.PI/3*i+Math.PI/6;return (x+r*Math.cos(a)).toFixed(1)+' '+(y+r*Math.sin(a)).toFixed(1)}).join('L')}z"/>`;
+const man=(x,y,f)=>`<g transform="translate(${x} ${y})"><circle cy="-46" r="15" fill="#f3c9a0"/><path d="M-19-30h38l-5 48h-28z" fill="${f}"/><path d="M-14 18h28l-4 40h-20z" fill="#fff"/><path d="M-11 54h22v12h-22z" fill="#111"/></g>`;
+const pouch=(x,f,t)=>`<g transform="translate(${x} 60)"><path d="M8 12h104l-6 190H2z" fill="#0003" transform="translate(9 8)"/><path d="M4 0h104l6 200H-2z" fill="${f}"/><path d="M4 0h104l1 22H3z" fill="#fff6"/><circle cx="56" cy="92" r="36" fill="#fff"/>${t}<path d="M24 154h64M34 170h44" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>`;
+const art={
+hive:()=>svg('#ffc93c',hex(60,60,62,'#ffd662')+hex(420,270,72,'#ffd662')+hex(430,60,46,'#f5b41f')+hex(70,280,50,'#f5b41f')+hex(240,160,118,'#10201b')+`<rect x="212" y="84" width="56" height="98" rx="28" fill="#fff"/><path d="M212 116h56M212 138h56" stroke="#ffc93c" stroke-width="9"/><path d="M190 146v10a50 50 0 0 0 100 0v-10M240 206v26M212 234h56" fill="none" stroke="#ffc93c" stroke-width="10" stroke-linecap="round"/>`),
+home:()=>svg('#2f6fdb',`<rect x="70" y="52" width="360" height="300" rx="14" fill="#1b4796"/><rect x="60" y="44" width="360" height="300" rx="14" fill="#fff"/><path d="M60 74V58q0-14 14-14h332q14 0 14 14v16z" fill="#dbe7fb"/><circle cx="80" cy="59" r="5" fill="#ff6242"/><circle cx="96" cy="59" r="5" fill="#ffc93c"/><path d="M60 74h360v128H60z" fill="#a9d3ff"/><path d="M60 202q90-50 180-20t180-10v30z" fill="#4fae7b"/><path d="M130 130h70v72h-70z" fill="#fff"/><path d="M120 134l45-38 45 38z" fill="#ff6242"/><path d="M154 168h22v34h-22z" fill="#2f6fdb"/><path d="M262 104h72v98h-72z" fill="#ffd873"/><path d="M274 118h16v16h-16zM306 118h16v16h-16zM274 146h16v16h-16zM306 146h16v16h-16z" fill="#1b4796"/><rect x="78" y="220" width="100" height="100" rx="8" fill="#e8effb"/><rect x="190" y="220" width="100" height="100" rx="8" fill="#e8effb"/><rect x="302" y="220" width="100" height="100" rx="8" fill="#e8effb"/><path d="M372 82a28 28 0 0 1 28 28c0 22-28 46-28 46s-28-24-28-46a28 28 0 0 1 28-28z" fill="#ff6242"/><circle cx="372" cy="110" r="11" fill="#fff"/>`),
+book:()=>svg('#d9ece5',`<path d="M60 268h360v14q0 10-10 10H70q-10 0-10-10z" fill="#51615b"/><rect x="92" y="52" width="296" height="216" rx="12" fill="#10201b"/><rect x="104" y="64" width="272" height="194" rx="4" fill="#fff"/><path d="M104 64h62v194h-62z" fill="#0b5c4d"/><path d="M118 92h34M118 112h26M118 132h30" stroke="#7fd6bf" stroke-width="7" stroke-linecap="round"/><path d="M270 118q-34-20-74-10v78q40-10 74 10 34-20 74-10v-78q-40-10-74 10z" fill="#ffd873"/><path d="M270 118v78" stroke="#d18f17" stroke-width="4"/><path d="M210 130q24-4 46 6M210 150q24-4 46 6M284 136q22-10 46-6M284 156q22-10 46-6" fill="none" stroke="#10201b" stroke-width="4" stroke-linecap="round"/><path d="M196 226h148" stroke="#cfe5dc" stroke-width="10" stroke-linecap="round"/><path d="M196 226h92" stroke="#ff6242" stroke-width="10" stroke-linecap="round"/>`),
+leaf:()=>svg('#c93a22',`<path d="M20 196Q110 40 300 50q130 8 166 86-60 128-226 136Q90 278 20 196z" fill="#8f2413" transform="translate(6 12)"/><path d="M20 190Q110 34 300 44q130 8 166 86-60 128-226 136Q90 272 20 190z" fill="#3f9a4d"/><path d="M20 190Q230 120 466 130" fill="none" stroke="#a6d873" stroke-width="7"/><path d="M110 166 160 84M190 146 240 60M270 136 316 56M140 170 180 246M230 146 280 254M320 136 366 222" stroke="#33803f" stroke-width="4"/><path d="M130 176 330 96q26 0 22 26L160 214q-34 0-30-38z" fill="#e39a3b"/><path d="M134 178 334 98" stroke="#f9cf7c" stroke-width="10" stroke-linecap="round"/><g><circle cx="312" cy="196" r="32" fill="#e8ecea"/><circle cx="312" cy="196" r="24" fill="#d9581f"/><circle cx="304" cy="190" r="5" fill="#ffd873"/><circle cx="382" cy="156" r="26" fill="#e8ecea"/><circle cx="382" cy="156" r="19" fill="#fffbe9"/><circle cx="388" cy="150" r="3" fill="#33803f"/><circle cx="376" cy="160" r="3" fill="#c93a22"/></g>`),
+foos:()=>svg('#1d8a4c',`<path d="M0 0h80v320H0zM160 0h80v320h-80zM320 0h80v320h-80z" fill="#22985a"/><circle cx="240" cy="160" r="70" fill="none" stroke="#fff" stroke-width="5"/><path d="M240 0v320" stroke="#fff" stroke-width="5"/><path d="M0 104h480M0 232h480" stroke="#123" stroke-width="12"/><path d="M0 101h480M0 229h480" stroke="#dfe7ea" stroke-width="7"/>${man(110,122,'#111')}${man(240,122,'#111')}${man(370,122,'#111')}${man(175,250,'#ff6242')}${man(305,250,'#ff6242')}<circle cx="262" cy="196" r="13" fill="#fff"/>`),
+shield:()=>svg('#e9edf0',`<path d="M0 250h480v70H0z" fill="#c9d1d6"/><path d="M240 40l104 36v84q0 82-104 130-104-48-104-130V76z" fill="#8d0f1c" transform="translate(8 8)"/><path d="M240 36l104 36v84q0 82-104 130-104-48-104-130V72z" fill="#d81f30"/><path d="M240 36v250q-104-48-104-130V72z" fill="#ec4553"/><path d="M176 186q0-10 10-14l12-4 16-30q5-9 16-9h30q11 0 17 8l22 30 14 5q10 4 10 14v18H176z" fill="#fff"/><path d="M212 166l12-22q2-4 8-4h8v26zM248 140h12q5 0 8 4l16 22h-36z" fill="#223"/><circle cx="206" cy="204" r="15" fill="#223"/><circle cx="292" cy="204" r="15" fill="#223"/><circle cx="206" cy="204" r="6" fill="#fff"/><circle cx="292" cy="204" r="6" fill="#fff"/>`),
+booth:()=>svg('#12473d',`<path d="M40 236 240 160l200 76-200 76z" fill="#1c6b5c"/><path d="M90 92l150-56v136L90 228z" fill="#fff"/><path d="M240 36l150 56v136l-150-56z" fill="#cfe5dc"/><path d="M90 70l150-56 150 56v26L240 40 90 96z" fill="#ff6242"/><path d="M108 116l54-20v64l-54 20z" fill="#7fd6bf"/><path d="M178 90l46-17v64l-46 17z" fill="#ffd873"/><path d="M270 82l96 36v62l-96-36z" fill="#10201b"/><path d="M284 118l20 8 10-14 14 34 10-10 16 6" fill="none" stroke="#ff6242" stroke-width="5" stroke-linejoin="round"/><path d="M180 232l60-23 60 23-60 23z" fill="#fff"/><path d="M180 232v28l60 23v-28z" fill="#e39a3b"/><path d="M300 232v28l-60 23v-28z" fill="#ffd873"/>`),
+pack:()=>svg('#f7e3c4',`<path d="M0 252h480v68H0z" fill="#e8c795"/>${pouch(48,'#c93a22','<path d="M40 100q-6-26 24-38 8 30-24 38z" fill="#c93a22"/>')}${pouch(300,'#e39a3b','<circle cx="46" cy="86" r="8" fill="#e39a3b"/><circle cx="66" cy="86" r="8" fill="#e39a3b"/><circle cx="56" cy="104" r="8" fill="#e39a3b"/>')}<g transform="translate(0 16)">${pouch(174,'#3f7d3a','<path d="M56 118V72M56 90q-20 0-20-18 20 0 20 18zM56 102q20 0 20-18-20 0-20 18z" stroke="#3f7d3a" stroke-width="3" fill="#7cb35a"/>')}</g>`)
+};
+
+/* YOUR PROJECTS. To use a real image: put it in an "images" folder beside this file
+   and set img:'images/medibeez.webp' on that project. */
+const projects=[
+{t:'Medibeez',d:'Logo, branding and design for a podcast and community platform for doctors and pharmacists.',c:['UI/UX','Branding'],a:'hive',img:'',u:'https://open.spotify.com/show/2cQltyQTO26flKBPEiETBR',go:'Listen on Spotify'},
+{t:'PlaceOwner',d:'Website redesign for a property marketplace, with a full UI/UX case study.',c:['UI/UX'],a:'home',img:'',u:'https://www.behance.net/gallery/260317663/Website-Redesign-UIUX-Case-Study',go:'Read the case study'},
+{t:'BSV TN Educational Portal',d:'Redesign of an educational portal.',c:['UI/UX'],a:'book',img:'',u:'https://www.behance.net/gallery/260319415/BSV-TN-Educational-Portal-(Redesign)',go:'Read the case study'},
+{t:'LF91 Food Festival',d:'Concept and key visual for Zee Live’s 2019 heritage food festival in Mumbai. The pitch was won.',c:['Events'],a:'leaf',img:'',u:'https://www.behance.net/gallery/82907439/LF91-Food-Festival-2019',go:'Read the case study'},
+{t:'Black & White EPL Nights',d:'Football-themed activation at UB City, Bengaluru: arch, walls, bar, hoardings and a human foosball setup.',c:['Events'],a:'foos',img:'',u:'https://www.behance.net/gallery/77683289/B-W-Branding-EPL-Nights-(UB-City-Bangalore-INDIA)',go:'Read the case study'},
+{t:'Toyota T-SHIELD',d:'Award-winning logo and a guardian character that teaches new owners about car care.',c:['Branding'],a:'shield',img:'',u:'https://drive.google.com/file/d/1RqwLn5-nJV5osXWaC61HlICT4ZFcIy16/view',go:'View the project'},
+{t:'CCC 2026 exhibition booth',d:'Exhibition booth design.',c:['Events'],a:'booth',img:'',u:'https://drive.google.com/file/d/1I--0BwtBfhJ-nnFKoq6xepnwgymB0lPr/view',go:'View the project'},
+{t:'Navya Foods',d:'Logo, stationery, product brochure and a full packaging range.',c:['Branding'],a:'pack',img:'',u:'https://www.behance.net/gallery/15417059/Navya-Foods-Private-Limited-',go:'Read the case study'}
+];
+const grid=document.getElementById('grid'),tabs=document.getElementById('tabs');
+const show=f=>{
+ grid.className='grid'+(f==='All'?' all':'');
+ grid.innerHTML=projects.filter(p=>f==='All'||p.c.includes(f)).map(p=>`<li><a href="${p.u}"><span class="pic">${p.img?`<img src="${p.img}" alt="${p.t}" loading="lazy">`:art[p.a]()}</span><h3>${p.t.replace('&','&amp;')}</h3><p>${p.d}</p><span class="go">${p.go}</span></a></li>`).join('');
+ for(const b of tabs.children)b.setAttribute('aria-pressed',b.textContent===f);
+};
+tabs.innerHTML=['All','UI/UX','Branding','Events'].map(x=>`<button type="button">${x}</button>`).join('');
+tabs.addEventListener('click',e=>{if(e.target.tagName==='BUTTON')show(e.target.textContent)});
+show('All');
+const copy=document.getElementById('copy');
+copy.addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('ksavareesan@gmail.com');copy.textContent='Copied'}catch{copy.textContent='Select the address above to copy'}
+ setTimeout(()=>copy.textContent='Copy email',2200);
+});
+}
+</script>
+</body>
+</html>
